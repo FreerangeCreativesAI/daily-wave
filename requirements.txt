@@ -1,0 +1,5 @@
+google-api-python-client
+dotenv
+google-auth-httplib2
+google-auth-oauthlib
+gspread
